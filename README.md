@@ -1,8 +1,8 @@
 # 车载平衡滚球运动控制系统
 
-> A vehicle-mounted ball-balancing system for the 2026 China Undergraduate Electronic Design Contest (Problem H).
-> A K230 handles OpenCV-based steel-ball detection and cascade control (Kalman + PID) of a beam driven by a stepper motor through a crank-linkage, while an MSPM0G3507 runs the vehicle, the menu/OLED UI and the task handshake.
-> Software only — no schematics, no mechanical drawings.
+**2026 全国大学生电子设计竞赛 H 题 · 省级一等奖**
+
+> **English summary** — A vehicle-mounted ball-balancing system built for Problem H of the 2026 China Undergraduate Electronic Design Contest, where it won a provincial first prize. While the car drives along the track, a steel ball must be held at a commanded position on a tilting beam. A Kendryte K230 (CanMV) runs OpenCV-based ball detection, Kalman filtering and cascade PID, driving a ZDT X42S stepper motor through a crank-linkage to tilt the beam, and streams RTSP H.264 video over its own Wi-Fi hotspot. A TI MSPM0G3507 handles vehicle motion (line following, encoders, IMU), the OLED menu and the eight-task state machine, coordinating with the K230 over a 115200 baud UART link. This repository contains the complete, competition-proven software plus wiring and protocol documentation. Schematics and mechanical drawings are not included.
 
 ---
 
@@ -320,12 +320,9 @@ K230 与 MSPM0 之间是一条 **115200 8N1** 的串口（K230 UART4 ↔ MSPM0 �
 
 ## 10. 比赛信息
 
-`TODO(待补充)` —— 请补充：
-
-- 赛事全称与年份
-- 赛区
-- 所获奖项
-- 题目全称
+- **赛事**：2026 年全国大学生电子设计竞赛
+- **题目**：H 题 · 车载平衡滚球运动控制系统
+- **奖项**：省级一等奖
 
 ---
 
